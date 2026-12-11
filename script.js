@@ -118,7 +118,6 @@ if (listEl) {
     }).join("");
 }
 
-// Гирлянда: на ПК плавно мерцает, на мобилке (< 640px) горит ровно без анимации
 (function initGarland() {
     let canvas = document.getElementById("garland-canvas");
     if (!canvas) {
@@ -301,7 +300,6 @@ if (listEl) {
     window.addEventListener("resize", updateGarland);
 })();
 
-// Лёгкий падающий снег
 const canvas = document.getElementById("snow-canvas");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
