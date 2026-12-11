@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ВИШЛИСТ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Гирлянда сверху: провод и лампочки строятся в script.js -->
+    <div class="garland" aria-hidden="true">
+        <svg class="garland__svg" id="garland-svg" viewBox="0 0 1440 115" preserveAspectRatio="none"></svg>
+    </div>
+
+    <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+    <main class="wishlist">
+        <header class="wishlist__header">
+            <h1 class="wishlist__title">ВИШЛИСТ</h1>
+        </header>
+
+        <div class="wishlist__list" id="wishlist-list"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
