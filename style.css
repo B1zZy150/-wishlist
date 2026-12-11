@@ -224,12 +224,7 @@ body {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    #snow-canvas,
-    #garland-canvas {
-        display: none;
-    }
-}
+
 @media (max-width: 640px) {
     *:not(#snow-canvas) {
         animation: none !important;
