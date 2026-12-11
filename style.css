@@ -230,3 +230,19 @@ body {
         display: none;
     }
 }
+@media (max-width: 640px) {
+    *:not(#snow-canvas) {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .row:hover {
+        transform: none !important;
+        filter: none !important;
+    }
+
+    .shop-btn:hover {
+        transform: none !important;
+        filter: none !important;
+    }
+}
