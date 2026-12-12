@@ -61,14 +61,14 @@ const items = [
             { url: "https://market.yandex.ru/cc/BnY4ec", label: "Яндекс Маркет" }
         ]
     },
-    {
+    /*{
         title: "шапка бини",
         note: "",
         image: "images/ei6.png",
         links: [
             { url: "https://market.yandex.ru/cc/BnYvNH", label: "Яндекс Маркет" }
         ]
-    },
+    },*/
     {
         title: "конструктор",
         note: "",
